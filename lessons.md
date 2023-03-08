@@ -2,7 +2,8 @@
 * _01-03-2022_ - [Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node](#aula-01)
 * _03-03-2022_ - [Lesson 02 - Kotlin and the Java Type System](#aula-02)
 * _03-03-2022_ - [Lesson 03 - Components and Metadata](#aula-03)
-* _08-03-2022_ - [Lesson 04 - Programming with Metadata](#aula-04)
+* _08-03-2022_ - [Lesson 04 - Kotlin to JVM](#aula-04)
+* _10-03-2022_ - [Lesson 05 - Programming with Metadata](#aula-05)
 
 ---
 
