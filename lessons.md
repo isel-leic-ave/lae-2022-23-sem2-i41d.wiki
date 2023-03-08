@@ -90,7 +90,7 @@
 
 * Homework 01 resolution
 * [Java Type descriptors](https://docs.oracle.com/javase/specs/jvms/se10/html/jvms-4.html#jvms-4.3.2)
-* Java access control - https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html
+* [Java access control](https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html)
 * Immutability through `final` fields equivalent to kotlin `val`
 * [Virtual](https://en.wikipedia.org/wiki/Virtual_function) and _non-virtual_ methods (Kotlin `open` _versus_ Java `final` )
 * Optional `@Override` annotation in Java equivalent to kotlin keyword `override`
