@@ -2,7 +2,7 @@
 * _01-03-2022_ - [Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node](#aula-01)
 * _03-03-2022_ - [Lesson 02 - Kotlin and the Java Type System](#aula-02)
 * _03-03-2022_ - [Lesson 03 - Components and Metadata](#aula-03)
-* _..-03-2022_ - [Lesson 04 - Programming with Metadata](#aula-04)
+* _08-03-2022_ - [Lesson 04 - Programming with Metadata](#aula-04)
 
 ---
 
@@ -78,10 +78,11 @@
   * **Lazy Load** - `Point.class` is loaded only when needed 
 * Managed Runtime:
   * Software components = Metadata + IR (_intermediate representation_) (e.g. bytecodes)
-  * Portability - Compile once and run everywhere.
+  * Interoperability supported at bytecode and metadata level e.g. Java <> Kotlin 
+  * Portability - Compile once and run everywhere with VM, e.g. JRE.
   * Jitter - Just-in-time compiler
   * Safety - NO invalid memory accesses
   * GC - Garbage Collector.
-  * ClassLoader and CLASSPATH - **dynamic** and **lazy** load.
+  * ClassLoader and CLASSPATH - dynamic and lazy load.
 
 ## <a name="aula-04">Lesson 04 -  Programming with Metadata</a>
