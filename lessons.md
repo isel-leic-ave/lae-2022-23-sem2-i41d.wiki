@@ -123,6 +123,6 @@ public final class Classroom {
 ```
 * Singleton design pattern
 * Private instance constructor to avoid new objects.
-* Translating kotlin extensions to Java. E.g.:
+* Translating kotlin extensions to Java.
 
 ## <a name="aula-06">Lesson 06 -  Programming with Metadata</a>
