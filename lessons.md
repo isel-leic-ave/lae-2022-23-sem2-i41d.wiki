@@ -2,8 +2,9 @@
 * _01-03-2022_ - [Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node](#aula-01)
 * _03-03-2022_ - [Lesson 02 - Kotlin and the Java Type System](#aula-02)
 * _03-03-2022_ - [Lesson 03 - Components and Metadata](#aula-03)
-* _08-03-2022_ - [Lesson 04 - Kotlin to JVM](#aula-04)
-* _10-03-2022_ - [Lesson 05 - Programming with Metadata](#aula-05)
+* _08-03-2022_ - [Lesson 04 - Java static members](#aula-04)
+* _10-03-2022_ - [Lesson 05 - Kotlin to JVM: extensions and object](#aula-05)
+* _10-03-2022_ - [Lesson 06 - Programming with Metadata](#aula-06)
 
 **Bibliography** - 
 [The Well-Grounded Java Developer, Second Edition](https://www.manning.com/books/the-well-grounded-java-developer-second-edition):
@@ -94,7 +95,7 @@
   * GC - Garbage Collector.
   * ClassLoader and CLASSPATH - dynamic and lazy load.
 
-## <a name="aula-04">Lesson 04 -  Kotlin to JVM</a>
+## <a name="aula-04">Lesson 04 -  Java static members</a>
 
 * Homework 01 resolution
 * [Java Type descriptors](https://docs.oracle.com/javase/specs/jvms/se10/html/jvms-4.html#jvms-4.3.2)
@@ -105,4 +106,23 @@
 * Java `static` members
 * Translating kotlin companion objects to Java
 
-## <a name="aula-05">Lesson 05 -  Programming with Metadata</a>
+## <a name="aula-05">Lesson 05 -  Kotlin to JVM: extensions and objects</a>
+
+* Homework 02 resolution
+* Translating kotlin companion objects to Java
+* Java static nested classes
+* Java static constructor
+* Translating kotlin objects to Java. E.g.:
+```java
+public final class Classroom {
+  public static final Classroom INSTANCE;
+  private Classroom();
+  public final void print();
+  static {};
+}
+```
+* Singleton design pattern
+* Private instance constructor to avoid new objects.
+* Translating kotlin extensions to Java. E.g.:
+
+## <a name="aula-06">Lesson 06 -  Programming with Metadata</a>
