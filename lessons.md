@@ -110,7 +110,7 @@
 
 * Homework 02 resolution
 * Translating kotlin companion objects to Java
-* Java static nested classes
+* Java static _nested classes_ e.g. `class Person { static class Companion { .. }}` => `Person$Companion`
 * Java static constructor
 * Translating kotlin objects to Java. E.g.:
 ```java
