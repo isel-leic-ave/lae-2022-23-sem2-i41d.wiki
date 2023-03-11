@@ -13,6 +13,7 @@
 * 4.1 - Class loading and class objects
 * 4.2 - Class loaders
 * 4.3 - Examining class files
+* 4.5 - Reflection
 
 ---
 
