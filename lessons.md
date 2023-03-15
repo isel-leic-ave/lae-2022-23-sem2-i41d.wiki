@@ -127,3 +127,45 @@ public final class Classroom {
 * Translating kotlin extensions to Java.
 
 ## <a name="aula-06">Lesson 06 -  Programming with Metadata</a>
+
+
+* **Reflection**  _object oriented_ API for _metadata_
+***
+* `KClass` is representing a type in Kotlin, whereas `Class` is representing a type in JVM.
+* `KClass` `--- .java --->` `Class`
+* `Class` `---- .kotlin --->` `KClass`
+* `TypeName.class` - returns the `Class` corresponding to the type `TypeName`.
+* `refObject.getClass()` - returns the `Class` of the object referenced by `refObject`.
+***
+* Java Reflection API (`java.lang.reflect`): `Class`, `Member`, `Field`, `Executable`, `Constructor`, `Method` and `Parameter`.
+* Inspecting functions trough Reflection API
+* `Method` => `Class<?>	getReturnType()`; `Parameter[] getParameters()`;
+* `Parameter` => `Class<?>	getType()` - the declared type for the parameter represented by this `Parameter`.
+* `Field` => `Class<?>	getType()` - the declared type for the field represented by this `Field`.
+* **NOTICE** do not mislead `getType()` with `getClass()`
+***
+* Invoking methods and creating instances:
+* `Method` => `Object	invoke(Object obj, Object... args)` 
+  * Invokes the underlying method represented by this `Method` object,
+  on the specified object `obj` with the specified parameters `args`.
+* **Check if a method is static** - `Modifier.isStatic(m.getModifiers())`
+* `Constructor` => `T newInstance(Object... initargs)`
+  * Uses the constructor represented by this `Constructor` object to create and initialize
+  a new instance of the constructor's declaring class, with the specified parameters `initargs`.
+***
+* `ClassLoader` - class-loading capability exposed to the user programmer.
+  * `BootstrapClassLoader` - used to get the absolute basic system loaded—essentially `java.base`.
+  * `AppClassLoader` - loads the application classes in CLASSPATH.
+  * `UrlClassLoader` - loads classes and resources from a search path of URLs.
+* Example
+```java
+static Stream<Class<?>>listClassesInClasspath() throws IOException {
+    ClassLoader cl = ClassLoader.getSystemClassLoader();     // An AppClassLoader instance
+    return list(cl.getResources("")).stream()
+            .filter(url -> url.getProtocol().equals("file")) // Exclude jar files
+            .map(url -> new File(toURI(url)))
+            .flatMap(f -> f.isDirectory() ? stream(f.listFiles()) : Stream.of(f))
+            .filter(f -> f.getName().contains(".class"))
+            .map(f -> loadClass(cl, qualifiedName(f.getName())));
+}
+```
