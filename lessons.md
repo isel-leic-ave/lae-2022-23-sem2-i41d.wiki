@@ -139,13 +139,13 @@ public final class Classroom {
 ***
 * Java Reflection API (`java.lang.reflect`): `Class`, `Member`, `Field`, `Executable`, `Constructor`, `Method` and `Parameter`.
 * Inspecting functions trough Reflection API
-* `Method` => `Class<?>	getReturnType()`; `Parameter[] getParameters()`;
-* `Parameter` => `Class<?>	getType()` - the declared type for the parameter represented by this `Parameter`.
-* `Field` => `Class<?>	getType()` - the declared type for the field represented by this `Field`.
+* `Method` => `Class<?> getReturnType()`; `Parameter[] getParameters()`;
+* `Parameter` => `Class<?> getType()` - the declared type for the parameter represented by this `Parameter`.
+* `Field` => `Class<?> getType()` - the declared type for the field represented by this `Field`.
 * **NOTICE** do not mislead `getType()` with `getClass()`
 ***
 * Invoking methods and creating instances:
-* `Method` => `Object	invoke(Object obj, Object... args)` 
+* `Method` => `Object invoke(Object obj, Object... args)` 
   * Invokes the underlying method represented by this `Method` object,
   on the specified object `obj` with the specified parameters `args`.
 * **Check if a method is static** - `Modifier.isStatic(m.getModifiers())`
