@@ -173,6 +173,11 @@ static Stream<Class<?>>listClassesInClasspath() throws IOException {
 ## <a name="aula-07">Lesson 07 - Programming with Metadata</a>
 
 * Homework 03 resolution
+***
+* Distinguishing between streams of `java.io` and `java.util.stream`.
+* `java.io` streams are related with implementations of `InputStream` and `OutputStream`.
+* `java.util.stream` provides abstractions on sequences and its operations like `filter`, `map`, `reduce`, etc.
+***
 * Type check, e.g. if `m` is compatible with `Method`: 
   * `m instanceof Method` => `true` if `m` is an instance of the class `Method` or any inherited class.
   * `m.getClass() == Method` => `true` if `m` has exactly the type `Method`.
