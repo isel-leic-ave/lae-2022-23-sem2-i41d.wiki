@@ -27,3 +27,9 @@ prints the result of invoking the given method `m`.
 
 Change the method  `printMethods(Appendable out, Class<?> clazz)` to call your `printCallParameterlessMethod` for
 every parameterless method with return type different of `void.class`.
+
+## Homework 03 - Reflection (_15-3-2023_)
+
+Solve the issue in the program of lesson 7 that throws the exception: `NoSuchMethodException: com.squareup.javapoet.FieldSpec.<init>()`.
+
+Modify `App.printCallParameterlessMethod` to invoke instance methods only for classes with a parameterless constructor.

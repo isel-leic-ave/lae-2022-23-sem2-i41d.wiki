@@ -5,6 +5,7 @@
 * _08-03-2022_ - [Lesson 04 - Java static members](#aula-04)
 * _10-03-2022_ - [Lesson 05 - Kotlin to JVM: extensions and object](#aula-05)
 * _10-03-2022_ - [Lesson 06 - Programming with Metadata](#aula-06)
+* _10-03-2022_ - [Lesson 07 - Programming with Metadata](#aula-07)
 
 **Bibliography** - 
 [The Well-Grounded Java Developer, Second Edition](https://www.manning.com/books/the-well-grounded-java-developer-second-edition):
@@ -128,7 +129,6 @@ public final class Classroom {
 
 ## <a name="aula-06">Lesson 06 -  Programming with Metadata</a>
 
-
 * **Reflection**  _object oriented_ API for _metadata_
 ***
 * `KClass` is representing a type in Kotlin, whereas `Class` is representing a type in JVM.
@@ -169,3 +169,13 @@ static Stream<Class<?>>listClassesInClasspath() throws IOException {
             .map(f -> loadClass(cl, qualifiedName(f.getName())));
 }
 ```
+
+## <a name="aula-07">Lesson 07 - Programming with Metadata</a>
+
+* Homework 03 resolution
+* Type check, e.g. if `m` is compatible with `Method`: 
+  * `m instanceof Method` => `true` if `m` is an instance of the class `Method` or any inherited class.
+  * `m.getClass() == Method` => `true` if `m` has exactly the type `Method`.
+* `get<member>` _versus_ `getDeclared<member>` to get inaccessible members (e.g. `private`).
+* `setAccessible(boolean)` => to invoke inaccessible methods or constructors (e.g. `private`)
+
