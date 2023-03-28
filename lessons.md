@@ -8,6 +8,7 @@
 * _10-03-2022_ - [Lesson 07 - Programming with Metadata](#aula-07)
 * _15-03-2022_ - [Lesson 08 - Logger via reflection](#aula-08)
 * _17-03-2022_ - [Lesson 09 - Logger and interface Getter and Annotations](#aula-09)
+* _12-03-2022_ - [Lesson 10 - Logger and Annotations with Class parameter](#aula-10)
 
 **Bibliography** - 
 [The Well-Grounded Java Developer, Second Edition](https://www.manning.com/books/the-well-grounded-java-developer-second-edition):
@@ -209,3 +210,10 @@ static Stream<Class<?>>listClassesInClasspath() throws IOException {
 * `getAnnotation(Class<T> annotationClass)`
 * [`Retention`](https://docs.oracle.com/javase/specs/jls/se18/html/jls-9.html#jls-9.6.4.2)
 * `@NonLog` and `AltName(name="<alternate name>"`
+
+## <a name="aula-10">Lesson 10 - Logger and Annotations with Class parameter</a>
+
+* Customizing the value printed by Logger. 
+* How to pass a function to annotations?
+* Use `Class` as annotation parameter.
+
