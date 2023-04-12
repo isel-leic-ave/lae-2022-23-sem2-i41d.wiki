@@ -13,6 +13,7 @@
 * _24-03-2022_ - Lesson 12 - Lab 2 - Assignment 1
 * _27-03-2022_ - Lesson 13 - Lab 3 - Assignment 1
 * _05-04-2022_ - [Lesson 14 -  Reflection Exercises](#aula-14)
+* _12-04-2022_ - [Lesson 14 -  Bytecode](#aula-14b)
 
 **Bibliography** - 
 [The Well-Grounded Java Developer, Second Edition](https://www.manning.com/books/the-well-grounded-java-developer-second-edition):
@@ -22,6 +23,7 @@
 * 4.2 - Class loaders
 * 4.3 - Examining class files
 * 4.5 - Reflection
+* 4.5 - Bytecode
 
 ---
 
@@ -311,4 +313,26 @@ assertTrue { cmp.compare(p4, p5) < 0 } // 11000 is < 17000
 </td>
 </tr>
 </table>
+
+## <a name="aula-14b">Lesson 14 -  Bytecode</a>
+
+* **Reference Types** are _instantiated_ in bytecodes with:
+  * `new` - _Allocates_ storage on Heap, initializes space and the object's header, and returns the reference to newbie object.
+  * `invokespecial` - Call to class `<init>` method (corresponding to constructor).
+* Instantiating a refence type, e.g. `Student(765134, "Ze Manel")` may produce in bytecodes:
+```
+new           #8   // class Student
+dup                // duplicates the value on top of the stack
+...                // One load (push) for each parameter of <init> (constructor)
+invokespecial #14  // Method Student."<init>"
+```
+* `invokestatic`
+* `invokespecial`
+* `invokevirtual`
+* `invokeinterface`
+* Constant Pool
+* Load and store opcodes
+* Shortcut opcode forms
+* Arithmetic
+* Execution Flow
 
