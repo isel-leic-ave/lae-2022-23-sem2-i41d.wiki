@@ -15,6 +15,8 @@
 * _05-04-2022_ - [Lesson 14 -  Reflection Exercises](#aula-14)
 * _12-04-2022_ - [Lesson 14 -  Bytecode](#aula-14b)
 
+---
+
 **Bibliography** - 
 [The Well-Grounded Java Developer, Second Edition](https://www.manning.com/books/the-well-grounded-java-developer-second-edition):
 * 1.1 - The language and the platform
@@ -23,9 +25,12 @@
 * 4.2 - Class loaders
 * 4.3 - Examining class files
 * 4.5 - Reflection
+***
 * 4.5 - Bytecode
-
----
+* 7.1 - Performance terminology: Some basic definitions
+* 7.2 - A pragmatic approach to performance analysis
+* 7.3 - What went wrong? Why do we have to care?
+* 7.4 - Why is Java performance tuning hard?
 
 ## <a name="aula-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
 
@@ -57,7 +62,7 @@
 * **Members** may be: _Fields_, _Constructors_ or _Methods_.
 * Constructor is a function with name `"<init>"` returning `void`.
 * Using `javap -p Student.class` to inspect metadata
-* Using `javap -c -p AppKt.class` to inspect metadata and bytecodes definition of data class `Point`
+* Using `javap -c -p AppKt.class` to inspect metadata and bytecode definition of data class `Point`
 * Analyzing kotin properties in Java.
 * **There are NO properties in Java Type System**.
 * A Kotlin property may generate: 
@@ -71,7 +76,7 @@
 ## <a name="aula-03">Lesson 03 - Components and Metadata</a>
 
 * **Component** - Reusable software unit, with:
-  * IR - code in _intermediate representation_ (e.g. bytecodes, IL, other)
+  * IR - code in _intermediate representation_ (e.g. bytecode, IL, other)
   * Metadata - auto description
   * Ready to use `=>` does not require static compilation.
   * API `=>` conforms to a public interface.
@@ -98,7 +103,7 @@
   * **Dynamic link** - `Point.class` on `App` compilation + link at runtime.
   * **Lazy Load** - `Point.class` is loaded only when needed 
 * Managed Runtime:
-  * Software components = Metadata + IR (_intermediate representation_) (e.g. bytecodes)
+  * Software components = Metadata + IR (_intermediate representation_) (e.g. bytecode)
   * Interoperability supported at bytecode and metadata level e.g. Java <> Kotlin 
   * Portability - Compile once and run everywhere with VM, e.g. JRE.
   * Jitter - Just-in-time compiler
@@ -316,23 +321,23 @@ assertTrue { cmp.compare(p4, p5) < 0 } // 11000 is < 17000
 
 ## <a name="aula-14b">Lesson 14 -  Bytecode</a>
 
-* **Reference Types** are _instantiated_ in bytecodes with:
+* **Reference Types** are _instantiated_ in bytecode with:
   * `new` - _Allocates_ storage on Heap, initializes space and the object's header, and returns the reference to newbie object.
   * `invokespecial` - Call to class `<init>` method (corresponding to constructor).
-* Instantiating a refence type, e.g. `Student(765134, "Ze Manel")` may produce in bytecodes:
+* Instantiating a refence type, e.g. `Student(765134, "Ze Manel")` may produce in bytecode:
 ```
 new           #8   // class Student
 dup                // duplicates the value on top of the stack
 ...                // One load (push) for each parameter of <init> (constructor)
 invokespecial #14  // Method Student."<init>"
 ```
-* `invokestatic`
-* `invokespecial`
-* `invokevirtual`
-* `invokeinterface`
+* `invokestatic` - no `this`required
+* `invokespecial` - static dispatch (i.e. non polymorphic)
+* `invokevirtual` - dynamic dispatch (i.e. polymorphic)
+* `invokeinterface` - dynamic dispatch (i.e. polymorphic) for interface methods
 * Constant Pool
+* 16-bit index into the constant pool
 * Load and store opcodes
 * Shortcut opcode forms
 * Arithmetic
 * Execution Flow
-
