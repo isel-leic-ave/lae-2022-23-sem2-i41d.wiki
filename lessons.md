@@ -157,6 +157,7 @@ public final class Classroom {
 * `Parameter` => `Class<?> getType()` - the declared type for the parameter represented by this `Parameter`.
 * `Field` => `Class<?> getType()` - the declared type for the field represented by this `Field`.
 * **NOTICE** do not mislead `getType()` with `getClass()`
+<a href="http://yuml.me/isel/edit/daabbed0"><img src="http://yuml.me/isel/java-reflect.svg"></a>
 ***
 * Invoking methods and creating instances:
 * `Method` => `Object invoke(Object obj, Object... args)` 
