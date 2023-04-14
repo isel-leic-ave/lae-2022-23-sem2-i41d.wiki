@@ -14,6 +14,8 @@
 * _27-03-2022_ - Lesson 13 - Lab 3 - Assignment 1
 * _05-04-2022_ - [Lesson 14 -  Reflection Exercises](#aula-14)
 * _12-04-2022_ - [Lesson 14 -  Bytecode](#aula-14b)
+* _14-04-2022_ - [Lesson 15 -  Meta-programming and Cojen Maker](#aula-15)
+* _14-04-2022_ - [Lesson 16 - Benchmarking](#aula-16)
 
 ---
 
@@ -342,3 +344,46 @@ invokespecial #14  // Method Student."<init>"
 * Shortcut opcode forms
 * Arithmetic
 * Execution Flow
+
+## <a name="aula-15">Lesson 15 -  Meta-programming and Cojen Maker</a>
+
+* Introduction to Metaprograming and dynamic code generation;
+* Cojen Maker API: `ClassMaker`, `MethodMaker`, `FieldMaker`
+* `finish(): Class`, `finishTo(OutputStream)`
+* Auxiliary function `printBytecodes(bytes: ByteArray)` of `autorouter` test project.
+
+## <a name="aula-16">Lesson 16 - Benchmarking</a>
+
+* Benchmark - assess the relative performance
+* Benchmark **!=** Unit Tests
+* A naif approach - direct measurement, e.g.
+  * `measureTimeMillis {  logger.log(Student(...)) }.also { println("logger.log() took $it millis"); }`
+* Some Problems: 
+  1. Mixing domain instantiation (i.e. `Student`) with operation execution `logger.log()`.
+  1. First execution includes Jitter overhead and misses optimizations.
+  1. Milliseconds could not be accurate  enough.
+  1. IO may be orders of magnitude slower than `log` operation itself
+  1. IDE (e.g. InteliJ) may induce other overheads.
+  1. Absolute results in milliseconds may vary on different hardware environments. 
+  1. `System.currentTimeMillis()` includes a System call with implicit overhead.
+  1. Garbage Collector may degrade performance  
+* Minimize side effects: 
+  1. Remove domain instantiation from operation measurement 
+  1. Include warm-up => Optimizations may improve performance 
+  1. Measure the total execution of several iterations rather than several measurements of single executions.
+  1. Avoid IO => Mocking IO 
+  1. Avoid extra tools such as IDE (e.g. InteliJ), gradle, or other => run directly on VM (e.g. `java`)
+  1. Baseline => How much can we improve performance?
+  1. _same as 3._
+  1. GC => Run several iterations and discard most divergent results.
+* JMH - Java Microbenchmark Harness.
+* Benchmark tests annotated with `@Benchmark`.
+* [JMH Gradle Plugin](https://github.com/melix/jmh-gradle-plugin)
+* `gradlew jmhJar`
+* `java -jar <path to JAR> -f 1 -wi 4 -i 4 -w 2 -r 2 -tu ms`:
+  * `-f` - forks
+  * `-wi` - warm-up iterations
+  * `-i` - iterations
+  * `-w` - each warm-up iteration duration
+  * `-r` - each iteration duration
+  * `-tu` - time unit
