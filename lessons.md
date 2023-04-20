@@ -355,6 +355,8 @@ invokespecial #14  // Method Student."<init>"
 * `finish(): Class`, `finishTo(OutputStream)`
 * Auxiliary function `printBytecodes(bytes: ByteArray)` of `autorouter` test project.
 
+<a href="isel-LAE-2023-week6-meta-programming.pdf"><img src="isel-LAE-2023-week6-meta-programming.gif" width="300"></a>
+
 ## <a name="aula-16">Lesson 16 - Benchmarking</a>
 
 * Benchmark - assess the relative performance
