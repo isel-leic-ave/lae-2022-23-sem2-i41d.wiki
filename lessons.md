@@ -16,6 +16,9 @@
 * _12-04-2022_ - [Lesson 14 -  Bytecode](#aula-14b)
 * _14-04-2022_ - [Lesson 15 -  Meta-programming and Cojen Maker](#aula-15)
 * _14-04-2022_ - [Lesson 16 - Benchmarking](#aula-16)
+* _19-04-2022_ - [Lesson 17 - LoggerDynamic](#aula-17)
+* _21-04-2022_ - Lesson 18 - Lab 4 - Assignment 2
+* _21-04-2022_ - Lesson 19 - Lab 5 - Assignment 2
 
 ---
 
@@ -387,3 +390,9 @@ invokespecial #14  // Method Student."<init>"
   * `-w` - each warm-up iteration duration
   * `-r` - each iteration duration
   * `-tu` - time unit
+
+## <a name="aula-17">Lesson 17 - LoggerDynamic with Cojen Maker</a>
+
+* `Logger` refactoring with a base type `AbstractLogger` extended by every logger approach: _baseline_, _reflect_ or _dynamic_.
+* Implementing a dynamic builder for a logger using Cojen Maker:
+  * `ClassMaker buildLoggerDynamicForProperties(Class<?> domain)`
