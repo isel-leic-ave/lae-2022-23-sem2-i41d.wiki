@@ -1,27 +1,31 @@
 **Lessons:**
-* _01-03-2022_ - [Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node](#aula-01)
-* _03-03-2022_ - [Lesson 02 - Kotlin and the Java Type System](#aula-02)
-* _03-03-2022_ - [Lesson 03 - Components and Metadata](#aula-03)
-* _08-03-2022_ - [Lesson 04 - Java static members](#aula-04)
-* _10-03-2022_ - [Lesson 05 - Kotlin to JVM: extensions and object](#aula-05)
-* _10-03-2022_ - [Lesson 06 - Programming with Metadata](#aula-06)
-* _15-03-2022_ - [Lesson 07 - Programming with Metadata](#aula-07)
-* _17-03-2022_ - [Lesson 08 - Logger via reflection](#aula-08)
-* _17-03-2022_ - [Lesson 09 - Logger and interface Getter and Annotations](#aula-09)
-* _22-03-2022_ - [Lesson 10 - Logger and Annotations with Class parameter](#aula-10)
-* _24-03-2022_ - Lesson 11 - Lab 1 - Assignment 1
-* _24-03-2022_ - Lesson 12 - Lab 2 - Assignment 1
-* _27-03-2022_ - Lesson 13 - Lab 3 - Assignment 1
-* _05-04-2022_ - [Lesson 14 -  Reflection Exercises](#aula-14)
-* _12-04-2022_ - [Lesson 14 -  Bytecode](#aula-14b)
-* _14-04-2022_ - [Lesson 15 -  Meta-programming and Cojen Maker](#aula-15)
-* _14-04-2022_ - [Lesson 16 - Benchmarking](#aula-16)
-* _19-04-2022_ - [Lesson 17 - LoggerDynamic](#aula-17)
-* _21-04-2022_ - Lesson 18 - Lab 4 - Assignment 2
-* _21-04-2022_ - Lesson 19 - Lab 5 - Assignment 2
-* _26-04-2022_ - [Lesson 20 - Boxing Unboxing](#aula-20)
-* _28-04-2022_ - Lesson 21 - Lab 6 - Assignment 2
-* _28-04-2022_ - Lesson 22 - Lab 7 - Assignment 2
+* _01-03-2023_ - [Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node](#aula-01)
+* _03-03-2023_ - [Lesson 02 - Kotlin and the Java Type System](#aula-02)
+* _03-03-2023_ - [Lesson 03 - Components and Metadata](#aula-03)
+* _08-03-2023_ - [Lesson 04 - Java static members](#aula-04)
+* _10-03-2023_ - [Lesson 05 - Kotlin to JVM: extensions and object](#aula-05)
+* _10-03-2023_ - [Lesson 06 - Programming with Metadata](#aula-06)
+* _15-03-2023_ - [Lesson 07 - Programming with Metadata](#aula-07)
+* _17-03-2023_ - [Lesson 08 - Logger via reflection](#aula-08)
+* _17-03-2023_ - [Lesson 09 - Logger and interface Getter and Annotations](#aula-09)
+* _22-03-2023_ - [Lesson 10 - Logger and Annotations with Class parameter](#aula-10)
+* _24-03-2023_ - Lesson 11 - Lab 1 - Assignment 1
+* _24-03-2023_ - Lesson 12 - Lab 2 - Assignment 1
+* _27-03-2023_ - Lesson 13 - Lab 3 - Assignment 1
+* _05-04-2023_ - [Lesson 14 -  Reflection Exercises](#aula-14)
+* _12-04-2023_ - [Lesson 14 -  Bytecode](#aula-14b)
+* _14-04-2023_ - [Lesson 15 -  Meta-programming and Cojen Maker](#aula-15)
+* _14-04-2023_ - [Lesson 16 - Benchmarking](#aula-16)
+* _19-04-2023_ - [Lesson 17 - LoggerDynamic](#aula-17)
+* _21-04-2023_ - Lesson 18 - Lab 4 - Assignment 2
+* _21-04-2023_ - Lesson 19 - Lab 5 - Assignment 2
+* _26-04-2023_ - [Lesson 20 - Boxing Unboxing](#aula-20)
+* _28-04-2023_ - Lesson 21 - Lab 6 - Assignment 2
+* _28-04-2023_ - Lesson 22 - Lab 7 - Assignment 2
+* _03-05-2023_ - [Lesson 23 - Garbage Collector](#aula-23)
+* _05-05-2023_ - Lesson 24 - Lab 8 - Assignment 2
+* _08-05-2023_ - Lesson 25 - Lab 9 - Assignment 2
+
 
 ---
 
