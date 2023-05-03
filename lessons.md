@@ -404,6 +404,15 @@ invokespecial #14  // Method Student."<init>"
 
 ## <a name="aula-20">Lesson 20 - Boxing Unboxing</a>
 
+* Categories of Types: 
+  * **Value Types** (e.g. Primitive types, e.g. Java `int`, `long`, `double`,...)
+  * **Reference Types** (e.g. `class`, `interface`,...)
+* Values \<_versus_\> Objects (in Heap);
+* Primitive `<versus>` Reference types
+* `int`, `long`, `double`, ... `<versus>` `Integer`, `Long`, `Double`, ...
+* [_Autoboxing_](https://docs.oracle.com/javase/tutorial/java/data/autoboxing.html) is the automatic conversion that the Java compiler makes between the primitive types and their corresponding object wrapper classes.
+* _unboxing_ - converting an object of a wrapper type (e.g. `Integer`) to its corresponding primitive (`int`) value is called .
+***
 * _Casting_ between reference types: 
   * upcasting in bytecodes it is only copying references, e.g. `aload_0` and `astore_1`
   * downcasting includes `checkcast` bytecode
@@ -419,8 +428,41 @@ reference on top of the stack.
   * e.g. `fun boxing(nr: Int) : Any { return nr }`
 * Reference Type `->` Primitive: _unboxing_ through `<Wrapper>.<primitive>Value()`
   * e.g. `fun unboxing(nr: Int?) : Int { return nr ?: throw Exception("Null not supported for primitive Int!") }`
-
+***
 |Types|Java|Kotlin|
 |----|----|---|
 |Value|`int`, `long`, `double`, ...| `Int`, `Long`, `Double`, ...|
 |Reference|`Integer`, `Long`, `Double`, ...| `Int?`, `Long?`, `Double?`, ...|
+
+## <a name="aula-23">Lesson 23 - Garbage Collector</a>
+
+* Local values in Stack `<versus>` Objects in Heap.
+* Local variables managed on stack \<_versus_\> Objects managed on Heap by _Garbage Collector_
+  * _Stack frame_ on function's execution => cleaned on function completion, including local variables.
+  * Unreachable objects are candidates for _Garbage Collector_
+* Object's **layout** and _header_ (containing type information):
+  * _header_ is useful for operations such as `obj::class` (`<=>` `obj.getClass()` in Java)
+* [_Garbage Collection_](https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html#t2) - "_process of looking at **heap memory**, identifying which objects are **in use** and which are not, and deleting the **unused** objects._"
+* Unused object, or _unreferenced_ object.
+* In use object, or a _referenced_ object:
+  * "_some part of your program still maintains a pointer to that object._"
+  * Referenced by a _root_ or belongs to a graph with a _root_ reference.
+  * _root reference_: 
+    * _Local_ variables - stored in the stack of a thread.
+    * _Static_ variables - belong to  the class type stored in _permanent_ generation.
+* GC basic process: 1. _Marking_ and 2. _Deletion_.
+* _Deletion_ approaches:
+  * Normal Deletion => holds a list to free spaces. !! memory allocation slower !!
+  *  Deletion with _Compacting_ => move referenced objects together ++ makes new memory allocation faster !!! longer garbage collection time !!!
+* _Generational Garbage Collection_:
+  * Most objects are short lived => GC is more effective in younger generations.
+  * Enhance the performance
+* [JVM Generations](https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html#t3):
+  * _Young Generation_ is where all new objects are allocated and aged.
+  * _Old Generation_ is used to store long surviving objects.
+  * _Permanent generation_ contains metadata, classes and methods.
+* "_Stop the World_" events:
+  * _minor garbage collection_ - collects the _young generation_.
+  * _major garbage collection_ - collects the _old generation_.
+* _Young Generation_ process: Eden, Survivor Space 0 and Survivor Space 1.
+
