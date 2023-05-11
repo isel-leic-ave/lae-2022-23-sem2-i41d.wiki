@@ -26,6 +26,8 @@
 * _05-05-2023_ - Lesson 24 - Lab 8 - Assignment 2
 * _08-05-2023_ - Lesson 25 - Lab 9 - Assignment 2
 * _10-05-2023_ - [Lesson 26 - Closeable](#aula-26)
+* _12-05-2022_ - [Lesson 27 - Sequences](#aula-27)
+* _12-05-2022_ - [Lesson 28 - yield](#aula-28)
 
 ---
 
@@ -480,3 +482,42 @@ reference on top of the stack.
    * `Cleanable` has a single method `clean()` that runs the cleaning action and unregisters the cleanable.
 *  Explicitly invoke the `clean()` method when the object is closed or no longer needed.
 *  If the `close()` method is not called, the cleaning action is called by the `Cleaner`.
+
+## <a name="aula-27">Lesson 27 - Sequences</a>
+
+* Distinguishing between: 
+  * General-purpose language, e.g. Kotlin, Java C#,
+  * Domain-specific languages, e.g. SQL, Jetpack Compose, Linq, 
+* E.g. SQL for relational data, e.g. `SELECT COUNT (DISTINCT ...) FROM ... WHERE ...`
+* E.g. Jetpack Compose `application { Window { MaterialTheme { ... } Column {... } } }`
+* E.g. Linq `from s in studentList group s by s.StandardID into sg select new { sg.Key, sg };`
+* [**Collection Pipeline**](https://martinfowler.com/articles/collection-pipeline/) -
+  "_organize some computation as a sequence of operations which compose by taking
+  a collection as output of one operation and feeding it into the next._"
+  * e.g. **method chaining**: `students.filter(...).map(...).distinct(...).count()`
+  * e.g. **nested function**: `count(distinct( map (... filter (...))))`
+* Collection pipeline: 
+  * `Data Source` `-->` `Intermediate Operation*` `-->` `Terminal Operation`
+  * May have many _intermediate operations_.
+  * After the _terminal operation_ we cannot chain any  intermediate operation.
+***
+* **Query Example**: `From a students listing select the first surname starting with letter A of a student with number greater than 47000`.
+* Divide and reorder requirements:
+  * `From a students listing...` - _data source_
+  * `... of a student with number greater than 47000` - - _intermediate operation_
+  * `... surname ...` - _intermediate operation_
+  * `... starting with letter A... ` - - _intermediate operation_
+  * `... select the first...` - _terminal operation_
+***
+* Kotlin 2 distinct APIs for _collections pipeline_: Iterable _versus_ Sequences
+* Collections are _eager_ with horizontal processing
+* Sequences are _lazy_ with vertical processing and can be infinite.
+* Marble diagrams.
+* Implementing `convert` and `where` equivalent to the **eager** version of `map` and `filter`.
+
+## <a name="aula-28">Lesson 28 - yield</a>
+
+* Implementing `convert` and `where` equivalent to the **lazy** version of `map` and `filter`.
+* Implementing lazy iterators `SequenceConvert` and `SequenceFilter`
+* [`sequence`](https://kotlinlang.org/docs/sequences.html#from-chunks) - Builds a Sequence lazily _yielding_ values one by one.
+* `suspend fun yield(value: T)` - Yields a value to the `Iterator` being built and suspends until the next value is requested.
