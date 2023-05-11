@@ -25,7 +25,7 @@
 * _03-05-2023_ - [Lesson 23 - Garbage Collector](#aula-23)
 * _05-05-2023_ - Lesson 24 - Lab 8 - Assignment 2
 * _08-05-2023_ - Lesson 25 - Lab 9 - Assignment 2
-
+* _10-05-2023_ - [Lesson 26 - Closeable](#aula-26)
 
 ---
 
@@ -470,3 +470,13 @@ reference on top of the stack.
   * _major garbage collection_ - collects the _old generation_.
 * _Young Generation_ process: Eden, Survivor Space 0 and Survivor Space 1.
 
+## <a name="aula-26">Lesson 26 - Closeable</a>
+
+* [The try-with-resources Statement](https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html)
+* A _resource_ is an object that must be _closed_ after use.
+* [Kotlin `use{}` extension](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/use.html)
+* [`Cleaner`](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/ref/Cleaner.html) - manage cleaning actions.
+   * `public Cleanable register(Object obj, Runnable action)` - Registers an object and a cleaning action, i.e. `Runnable`
+   * `Cleanable` has a single method `clean()` that runs the cleaning action and unregisters the cleanable.
+*  Explicitly invoke the `clean()` method when the object is closed or no longer needed.
+*  If the `close()` method is not called, the cleaning action is called by the `Cleaner`.
