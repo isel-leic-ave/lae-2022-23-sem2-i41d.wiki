@@ -521,3 +521,12 @@ reference on top of the stack.
 * Implementing lazy iterators `SequenceConvert` and `SequenceFilter`
 * [`sequence`](https://kotlinlang.org/docs/sequences.html#from-chunks) - Builds a Sequence lazily _yielding_ values one by one.
 * `suspend fun yield(value: T)` - Yields a value to the `Iterator` being built and suspends until the next value is requested.
+
+## <a name="aula-29">Lesson 29 - Generics and Type Erasure</a>
+
+* _Type Erasure_:
+  * Replace all type parameters in generic types with their bounds or `Object`
+  * Insert type casts (i.e. bytecode `checkcast`) if necessary to preserve type safety.
+* _Type Erasure_ and the need of parameter `destination: KClass<T>`
+* Inline functions and [Reified type parameters](https://kotlinlang.org/docs/inline-functions.html#reified-type-parameters)
+  to allow the use of `T::class`
