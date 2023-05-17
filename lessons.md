@@ -28,6 +28,7 @@
 * _10-05-2023_ - [Lesson 26 - Closeable](#aula-26)
 * _12-05-2022_ - [Lesson 27 - Sequences](#aula-27)
 * _12-05-2022_ - [Lesson 28 - yield](#aula-28)
+* _17-05-2022_ - [Lesson 29 - Generics and Type Erasure](#aula-29)
 
 ---
 
