@@ -531,3 +531,23 @@ reference on top of the stack.
 * _Type Erasure_ and the need of parameter `destination: KClass<T>`
 * Inline functions and [Reified type parameters](https://kotlinlang.org/docs/inline-functions.html#reified-type-parameters)
   to allow the use of `T::class`
+
+## <a name="aula-30">Lesson 30 - Exercises with lazy sequences</a>
+
+1. `fun <T> Sequence<T>.concat(other: Sequence<T>) = Sequence<T>`
+2. `fun <T : Any?> Sequence<T>.collapse() = Sequence<T>`
+3. `fun <T> Sequence<T>.window(size: Int) = Sequence<Sequence<T>>`
+
+## <a name="aula-31">Lesson 31 - `yield` under the hood</a>
+
+* [Generator](https://en.wikipedia.org/wiki/Generator_(computer_programming)) -
+  "_A generator is very similar to a function that returns an array, however,
+  instead of building an array containing all the values and returning them all
+  at once, a generator **yields** the values one at a time_"
+* Kotlin `yield` as a suspend function.
+* Distinguish _normal_ function != suspend function
+* _normal_ function => Direct Style => Result is the returned value
+* suspend function => Continuation passing style - Control is passed explicitly in the form of a **continuation**.
+* Kotlin: `interface Continuation<T> { ... fun resumeWith(result: Result<T>) }`
+* Deconstructing a state machine from compiled suspend function.
+* Implementing a `SequenceScopeIterator` 
