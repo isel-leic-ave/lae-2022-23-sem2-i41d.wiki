@@ -29,6 +29,8 @@
 * _12-05-2022_ - [Lesson 27 - Sequences](#aula-27)
 * _12-05-2022_ - [Lesson 28 - yield](#aula-28)
 * _17-05-2022_ - [Lesson 29 - Generics and Type Erasure](#aula-29)
+* _19-05-2022_ - [Lesson 30 - Sequences Exercises](#aula-30)
+* _19-05-2022_ - [Lesson 31 - `yield` under the hood](#aula-31)
 
 ---
 
