@@ -26,11 +26,11 @@
 * _05-05-2023_ - Lesson 24 - Lab 8 - Assignment 2
 * _08-05-2023_ - Lesson 25 - Lab 9 - Assignment 2
 * _10-05-2023_ - [Lesson 26 - Closeable](#aula-26)
-* _12-05-2022_ - [Lesson 27 - Sequences](#aula-27)
-* _12-05-2022_ - [Lesson 28 - yield](#aula-28)
-* _17-05-2022_ - [Lesson 29 - Generics and Type Erasure](#aula-29)
-* _19-05-2022_ - [Lesson 30 - Sequences Exercises](#aula-30)
-* _19-05-2022_ - [Lesson 31 - `yield` under the hood](#aula-31)
+* _12-05-2023_ - [Lesson 27 - Sequences](#aula-27)
+* _12-05-2023_ - [Lesson 28 - yield](#aula-28)
+* _17-05-2023_ - [Lesson 29 - Generics and Type Erasure](#aula-29)
+* _19-05-2023_ - [Lesson 30 - Sequences Exercises](#aula-30)
+* _19-05-2023_ - [Lesson 31 - `yield` under the hood](#aula-31)
 
 ---
 
@@ -38,6 +38,7 @@
 [The Well-Grounded Java Developer, Second Edition](https://www.manning.com/books/the-well-grounded-java-developer-second-edition):
 * 1.1 - The language and the platform
 * 1.2 - The new Java release model
+* 9,6 - Java interoperability
 * 4.1 - Class loading and class objects
 * 4.2 - Class loaders
 * 4.3 - Examining class files
@@ -48,6 +49,10 @@
 * 7.2 - A pragmatic approach to performance analysis
 * 7.3 - What went wrong? Why do we have to care?
 * 7.4 - Why is Java performance tuning hard?
+* 7.5 - Garbage collection
+***
+* 15.3.7 - Sequences
+* 16.3 - Under the hood with Kotlin coroutines
 
 ## <a name="aula-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
 
